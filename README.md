@@ -26,8 +26,6 @@ The core logic utilizes Python dictionaries and the `.get()` method to efficient
    ```bash
    python3 duplicate_counter.py
 
-## How to Use 
-
 * The program will first ask if you want to count only letters. Type `yes` or `no`.<br />
 * Type any string of text you want to analyze.<br />
 * The program will output a list of characters that appear more than once, along with their exact count.<br />
