@@ -1,6 +1,10 @@
 # Creator: Marialda Cabral
 # This function counts only the number of letters in the string
 
+# ==========================================
+# Import
+# ==========================================
+import string
 
 # ==========================================
 # FUNCTION
@@ -10,9 +14,10 @@ def count_letters(s):
         return 0
     
     first_char = s[0]
-    ascii_val = ord(first_char)
-        
-    if (65 <= ascii_val <= 90) or (97 <= ascii_val <= 122):
+    
+
+    # This will only be True for standard A-Z and a-z
+    if first_char in string.ascii_letters:
         return 1 + count_letters(s[1:])
     else:
         return count_letters(s[1:])
